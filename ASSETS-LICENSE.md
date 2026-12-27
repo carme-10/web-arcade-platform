@@ -9,3 +9,6 @@ of this repository grants any license or other right to copy, reproduce,
 modify, distribute, publicly display, or otherwise use the Assets. Any such
 use requires the prior written permission of the copyright holder, except
 where permitted by applicable law.
+
+Third-party assets are not covered by this notice and keep their own licenses.
+See [frontend/THIRD-PARTY-LICENSES.md](./frontend/THIRD-PARTY-LICENSES.md).
