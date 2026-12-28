@@ -1,6 +1,7 @@
 import { useRef, useState } from 'react';
 import { Math as PhaserMath } from 'phaser';
 import { IRefPhaserGame, PhaserGame } from './PhaserGame';
+import { start } from './game/main';
 import { MainMenu } from './game/scenes/MainMenu';
 
 function App()
@@ -83,7 +84,7 @@ function App()
 
     return (
         <div id="app">
-            <PhaserGame ref={phaserRef} currentActiveScene={currentScene} />
+            <PhaserGame ref={phaserRef} start={start} currentActiveScene={currentScene} />
             <div>
                 <div>
                     <button className="button" onClick={changeScene}>Change Scene</button>
