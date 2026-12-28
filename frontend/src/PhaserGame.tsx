@@ -9,7 +9,7 @@ export interface IRefPhaserGame
 
 interface IProps
 {
-    // Must be a stable reference: an inline arrow function would restart the game on every render
+    // `start` and `ref` must be stable references: an inline arrow function for either would restart the game on every render
     start: StartGame;
     currentActiveScene?: (scene_instance: Phaser.Scene) => void
 }
