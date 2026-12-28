@@ -14,6 +14,15 @@ Run in `frontend/`:
 
 No tests are defined yet. Add verified commands here when tooling is introduced.
 
+## Rules
+
+- Comment non-obvious steps, explaining why they are needed. Do not comment what the code already says.
+- Do not run git commands that change the repository or the remote (commit, push, checkout, merge, etc.) unless the user explicitly asks for or approves them. Proposing such a command and waiting for the user's approval is fine. Read-only commands such as `git status` and `git diff` are fine.
+- After changing code in `frontend/`, run `npm run typecheck` and `npm run lint`, and report any failure.
+- Ask before adding a dependency. Its license must be compatible with GPL-3.0.
+- Do not add third-party code or assets without checking their license and recording them in `frontend/THIRD-PARTY-LICENSES.md`.
+- Keep changes within the request. Suggest unrelated refactors instead of making them.
+
 ## Planning
 
 Save implementation plans in `.agents/plans/`; the directory is gitignored.
