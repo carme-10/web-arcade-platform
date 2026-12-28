@@ -1,4 +1,4 @@
-import { EventBus } from '../EventBus';
+import { SCENE_READY } from '../../gameContract';
 import { Scene } from 'phaser';
 
 export class Game extends Scene
@@ -26,7 +26,7 @@ export class Game extends Scene
             align: 'center'
         }).setOrigin(0.5).setDepth(100);
 
-        EventBus.emit('current-scene-ready', this);
+        this.game.events.emit(SCENE_READY, this);
     }
 
     changeScene ()
