@@ -1,5 +1,17 @@
 # web-arcade-platform
 
+## Getting started
+
+Requires Node.js and npm.
+
+```sh
+cd frontend
+npm ci
+npm run dev
+```
+
+Then open http://localhost:8080.
+
 ## License
 
 * **Source Code:** Licensed under the [GPL-3.0 License](./LICENSE).

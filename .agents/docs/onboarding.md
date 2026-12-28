@@ -2,6 +2,7 @@
 
 ## Layout
 
+- `frontend/` contains the Vite, React, TypeScript and Phaser app.
 - `AGENTS.md` is the canonical agent-facing entry file.
 - `.agents/docs/` contains team-governing documentation.
 - `.agents/plans/` contains implementation plans and is gitignored.

@@ -4,7 +4,15 @@ A browser-based arcade platform.
 
 ## Commands
 
-No build, test, or run commands are currently defined. Add verified commands here when project tooling is introduced.
+Run in `frontend/`:
+
+- `npm ci`: install dependencies
+- `npm run dev`: dev server at http://localhost:8080
+- `npm run typecheck`
+- `npm run lint`
+- `npm run build`: type-check and build to `dist/`
+
+No tests are defined yet. Add verified commands here when tooling is introduced.
 
 ## Planning
 
