@@ -9,6 +9,7 @@
     "build": "tsc --noEmit && vite build --config vite/config.prod.mjs",
     "typecheck": "tsc --noEmit",
     "lint": "eslint .",
+    "test": "vitest run",
     "preview": "vite preview --config vite/config.prod.mjs"
   },
   "dependencies": {
@@ -25,9 +26,10 @@
     "eslint-plugin-react-hooks": "^5.2.0",
     "eslint-plugin-react-refresh": "^0.4.19",
     "globals": "^16.0.0",
+    "terser": "^5.28.1",
     "typescript": "~5.7.2",
     "typescript-eslint": "^8.26.1",
     "vite": "^6.3.1",
-    "terser": "^5.28.1"
+    "vitest": "^5.1.2"
   }
 }

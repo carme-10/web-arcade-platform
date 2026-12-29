@@ -10,9 +10,8 @@ Run in `frontend/`:
 - `npm run dev`: dev server at http://localhost:8080
 - `npm run typecheck`
 - `npm run lint`
+- `npm test`: run the unit tests once (Vitest; needs Node.js 22.12+, 24 or 26+)
 - `npm run build`: type-check and build to `dist/`
-
-No tests are defined yet. Add verified commands here when tooling is introduced.
 
 ## Rules
 
