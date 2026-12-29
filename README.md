@@ -12,6 +12,16 @@ npm run dev
 
 Then open http://localhost:8080.
 
+## Team
+
+Each member leads an area; both contribute to all of them.
+
+- **Giuliano:** game development (Phaser)
+- **Carmelo:** frontend (React)
+- **To be decided:** backend (TypeScript)
+
+See [the project requirements](.agents/docs/requirements.md) for the full split.
+
 ## License
 
 * **Source Code:** Licensed under the [GPL-3.0 License](./LICENSE).
