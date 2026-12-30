@@ -245,3 +245,41 @@ describe('every gap can be reached', () => {
         expect(states.length).toBeGreaterThan(0);
     });
 });
+
+// Handwritten tests
+describe('a collision', () => {
+    it('ends the round and keeps the score', () => {
+        // Arrange
+        const start = roundWith({
+            y: 300,
+            score: 3,
+            obstacles: [{ x: 140, gapY: 640, passed: false }]
+            // Overlaps the character horizontally; its gap goes from y 470 to 810, so y 300 is in the upper part
+        });
+
+        // Act
+        const crashed = advance(start, FRAME, middle);
+
+        // Assert
+        expect(crashed.isOver).toBe(true);
+        expect(crashed.score).toBe(3);
+    });
+});
+
+describe('the top edge', () => {
+    it('lets the character fall again after stopping it', () => {
+        // Arrange
+        const start = roundWith({
+            y: 35,
+            velocity: -760
+        });
+
+        // Act
+        const stopped = advance(start, FRAME, middle); // reaches the top edge, which resets the velocity to 0
+        const falling = advance(stopped, FRAME, middle);
+
+        // Assert
+        expect(stopped.y).toBe(30);
+        expect(falling.y).toBeGreaterThan(stopped.y);
+    });
+});
