@@ -8,7 +8,7 @@ Exam rules for the Software Quality and Project Development course. The source i
 - Write everything in English: README, code, comments, commits, docs.
 - Use [conventional commits](https://www.conventionalcommits.org/en/v1.0.0/) for every commit.
 - Follow an agentic workflow such as [RPAC](https://eai-org.github.io/agent-toolkit-docs/task-workflow/) (Refine, Plan, Act, Consolidate).
-- The team writes 3 unit tests and 3 E2E scenarios by hand and points them out in the presentation. Agents must not write or rewrite these.
+- Each member of the team writes 3 unit tests and 3 E2E scenarios by hand and points them out in the presentation. Agents must not write or rewrite these.
 
 ## Grading criteria (27 points)
 
