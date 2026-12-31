@@ -23,6 +23,11 @@ No tests are defined yet. Add verified commands here when tooling is introduced.
 - Do not add third-party code or assets without checking their license and recording them in `frontend/THIRD-PARTY-LICENSES.md`.
 - Keep changes within the request. Suggest unrelated refactors instead of making them.
 
+## Project docs
+
+- Read [the project guidelines](.agents/docs/project-guidelines.md) before planning, writing code, tests or docs, or preparing a commit or Pull Request.
+- Read [the requirements](.agents/docs/requirements.md) when planning or changing a feature.
+
 ## Planning
 
 Save implementation plans in `.agents/plans/`; the directory is gitignored.
