@@ -26,5 +26,7 @@ Each member leads an area; both contribute to all of them.
 
 - **Giuliano, game development:** builds the Phaser games in `frontend/src/game/`.
 - **Carmelo, frontend and integration:** builds the web interface and the React/TypeScript frontend architecture, and integrates the Phaser games into the platform.
-- **Backend, lead to be decided:** the TypeScript backend and its PostgreSQL database.
-- **Shared:** the backend API and the game contract (`frontend/src/gameContract.ts`), agreed before either side changes them; pipeline, E2E tests, Docker and report. Each member writes the unit tests for their own code and reviews the other's Pull Requests.
+- **Backend, split by domain:** one TypeScript backend and one PostgreSQL database.
+  - **Giuliano:** scores, ratings and leaderboards.
+  - **Carmelo:** users and authentication, plus the shared setup (backend scaffold, PostgreSQL, migrations, Docker).
+- **Shared:** the backend API, any schema or migration change that affects both modules, and the game contract (`frontend/src/gameContract.ts`), agreed before either side changes them; pipeline, E2E tests and report. Each member writes the unit tests for their own code and reviews the other's Pull Requests.
